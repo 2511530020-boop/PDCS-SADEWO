@@ -25,6 +25,18 @@ data class MahasiswaDetailResponse(
     val data: Mahasiswa? = null
 )
 
+// Untuk POST, PUT, DELETE
+data class MahasiswaPostResponse(
+    @SerializedName("status")
+    val status: Boolean,
+
+    @SerializedName("message")
+    val message: String? = null,
+
+    @SerializedName("data")
+    val data: Any? = null
+)
+
 data class Mahasiswa(
     @SerializedName("id")
     val id: String,

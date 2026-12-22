@@ -7,12 +7,11 @@ import retrofit2.converter.gson.GsonConverterFactory
 import java.util.concurrent.TimeUnit
 
 object ApiConfig {
-    // BASE_URL sesuaikan dengan server masing-masing.
-    // Contoh: server laptop di http://localhost:8080/belinyu/api/
-    // maka untuk emulator gunakan http://10.0.2.2:8080/belinyu/api/
-    private const val BASE_URL = "http://10.0.2.2:8080/belinyu/api/"
+
+    private const val BASE_URL = "http://192.168.1.54:8 080/akademik/api/"
 
     fun getApiService(): ApiInterface {
+
         val loggingInterceptor = HttpLoggingInterceptor().apply {
             level = HttpLoggingInterceptor.Level.BODY
         }
